@@ -1,0 +1,6 @@
+Assignment 2 — Timing-CPA on AES (single-point leakage)
+Rows: N=999,999
+Method: Vectorized correlation via group stats per plaintext value. For each byte and k∈[0..255],
+correlate HW(SBox(p^k)) with timing; pick argmax |corr|.
+
+Recovered key (guesses): ba 4e 15 0c 28 ae a8 a6 ab f7 15 88 55 cf 15 1e
